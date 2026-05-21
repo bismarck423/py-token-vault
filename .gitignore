@@ -1,0 +1,24 @@
+# 1. 屏蔽网安本地核心数据（绝对不能传！）
+secure_vault.dat
+secure_vault.tmp
+
+# 2. 屏蔽 IDE 和系统本地配置
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# 3. 屏蔽 Python 虚拟环境和缓存
+.venv/
+venv/
+ENV/
+__pycache__/
+*.pyc
+
+# 4. 屏蔽打包残留（Releases 附件除外）
+build/
+dist/
+*.spec
